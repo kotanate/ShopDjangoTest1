@@ -11,3 +11,4 @@ venv/
 logs/
 db.sqlite3
 untitled*.py
+.env
