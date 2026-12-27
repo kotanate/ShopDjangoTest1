@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.git/
+.gitignore
+.spyproject/
+.venv/
+venv/
+logs/
+db.sqlite3
+untitled*.py
